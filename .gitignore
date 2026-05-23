@@ -1,0 +1,5 @@
+/assests
+/.idea
+/.venv
+/.env
+**/.DS_Store
